@@ -14,3 +14,15 @@ This can be set up in your master server/servers and is in charge of storing met
 ### The Clients
 These are any number of machines that are properly setup with MooseFS and are able to communicate with the managing server.
 
+## How Does it Work?
+MooseFS works by having the OSs kernel transfer all file operations to the FUSE (Filesystem in Userspace), which communicates with the mfsmount process. 
+
+The mfsmount process communicates with the managing server whenever a process such as the following is executed:
+* Creating files
+* Deleting files
+* Reading directories
+* Reading and changing attributes
+* Changing file sizes
+
+
+
