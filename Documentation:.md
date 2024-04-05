@@ -7,6 +7,11 @@ RHEL/CentOS 7/8/9
 FreeBSD 11/12/13
 macOS 10.11+ 
 
+### Minimal Required Packages
+* `moosefs-master`
+* `moosefs-chunkserver`
+* `moosefs-client`
+
 **MooseFS** uses a server hierarchy to function. These parts being:
 
 ### The Master Server(s)
