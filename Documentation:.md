@@ -1,6 +1,13 @@
 # About MooseFS
 
-**MooseFS** is a file system service with high fault tolerance that makes data stored across multiple servers accessible on one system, minimizing clutter. **MooseFS** supports Ubuntu, Debian, RHEL, CentOS, OpenSUSE, FreeBSD, and macOS. **MooseFS** uses a server hierarchy to function. These parts being:
+**MooseFS** is a file system service with high fault tolerance that makes data stored across multiple servers accessible on one system, minimizing clutter. **MooseFS** supports these OSs:
+Ubuntu 16/18/20/22
+Debian 8/9/10/11
+RHEL/CentOS 7/8/9 
+FreeBSD 11/12/13
+macOS 10.11+ 
+
+**MooseFS** uses a server hierarchy to function. These parts being:
 
 ### The Master Server(s)
 The Master server is responsible for managing where files are stored, who and how they can be accessed, storing metadata for each file and client requests. 
