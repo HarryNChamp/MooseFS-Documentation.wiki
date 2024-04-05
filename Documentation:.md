@@ -1,13 +1,19 @@
 # About MooseFS
+![image](https://github.com/HarryNChamp/MooseFS-Documentation/assets/112408779/6cc266f0-2474-464c-969c-f72b9997aeed)
 
-**MooseFS** is a file system service with high fault tolerance that makes data stored across multiple servers accessible on one system, minimizing clutter. **MooseFS** supports these OSs:
+**MooseFS** is a file system service with high fault tolerance that makes data stored across multiple servers accessible on one system, minimizing clutter. 
+It was released on 
+**MooseFS** supports these OSs:
 Ubuntu 16/18/20/22
 Debian 8/9/10/11
 RHEL/CentOS 7/8/9 
 FreeBSD 11/12/13
 macOS 10.11+ 
 
-### Minimal Required Packages
+### MooseFS' Functionality
+![image](https://github.com/HarryNChamp/MooseFS-Documentation/assets/112408779/0da5a296-4069-4ac9-9bac-d569402576b9)
+
+There are three base packages that are **needed** in order for MooseFS to function, those being:
 * `moosefs-master`
 * `moosefs-chunkserver`
 * `moosefs-client`
