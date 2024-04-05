@@ -55,6 +55,18 @@ The mfsmount process communicates with the managing server whenever a process su
 * Provides block storage
 * Ethernet support
 
+**Pros**
+* Flexible
+* High Performance
+* _Mostly_ free
+
+**Cons**
+* Dependent on DNS
+* No GUI
+* Doesn't support Windows unless you pay up
+
+
+
 
 
 
