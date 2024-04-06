@@ -6,9 +6,13 @@ It was released on
 **MooseFS** supports these OSs:
 
 Ubuntu 16/18/20/22
+
 Debian 8/9/10/11
+
 RHEL/CentOS 7/8/9 
+
 FreeBSD 11/12/13
+
 macOS 10.11+ 
 
 ### MooseFS' Functionality
