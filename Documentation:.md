@@ -4,6 +4,7 @@
 **MooseFS** is a file system service with high fault tolerance that makes data stored across multiple servers accessible on one system, minimizing clutter. 
 It was released on 
 **MooseFS** supports these OSs:
+
 Ubuntu 16/18/20/22
 Debian 8/9/10/11
 RHEL/CentOS 7/8/9 
