@@ -2,7 +2,7 @@
 ![image](https://github.com/HarryNChamp/MooseFS-Documentation/assets/112408779/6cc266f0-2474-464c-969c-f72b9997aeed)
 
 **MooseFS** is a file system service with high fault tolerance that makes data stored across multiple servers accessible on one system, minimizing clutter. 
-It was released on 
+It was initially released on May 30th, 2008
 **MooseFS** supports these OSs:
 
 Ubuntu 16/18/20/22
